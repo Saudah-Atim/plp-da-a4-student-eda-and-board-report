@@ -34,7 +34,7 @@ This analysis explores Duka Electronics sales from January to June 2026. It comp
 
 The following image presents the final Duka Electronics board report, including the key sales findings and visualisations.
 
-Final One-Page Board Report](reports/duka_board_report.png)
+![Final One-Page Board Report](reports/duka_board_report.png)
 
 ## Board Summary
 
