@@ -7,7 +7,7 @@
 ## Dashboard Screenshots
 
 ### Screenshot 1: Sales Overview
-![Sales Overview](dashboard_screenshot_1.png)
+![Sales Overview](dashboard_screenshot_1.png.png)
 
 ### Screenshot 2: Sales Breakdown and Filters
 ![Sales Breakdown](dashboard_screenshot_2.png)
